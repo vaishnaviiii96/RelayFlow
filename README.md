@@ -1,6 +1,6 @@
 # RelayFlow — Digital Marketing Portfolio Project
 
-🔗 **[Live Demo](your-deployed-url-here)**
+🔗 **[Live Demo](https://relayflow99.vercel.app/)**
 
 > **Note:** RelayFlow is a fictional product built for portfolio purposes. All analytics, testimonials, and customer metrics are simulated/sample data structured to match real GA4 and ad platform exports — not live traffic or real customers.
 
