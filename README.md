@@ -44,10 +44,4 @@ Built to simulate the full top-of-funnel GTM motion for a B2B SaaS product — f
 - Expand the blog content cluster around onboarding/churn-adjacent keywords to compound organic growth
 - Test a shorter lead capture form (name + email only) against the current one to isolate friction
 
----
 
-## Quick Setup & Free Deployment
-
-1. **Swap in your GA4 Measurement ID:** Replace `G-XXXXXXXXXX` in `index.html` and `blog/b2b-saas-customer-onboarding-checklist.html`.
-2. **Swap in real analytics data:** Update `data/analytics-export.json` with your real GA4/ad exports.
-3. **Deploy for free:** Push this repository to GitHub and connect it to **Vercel**, **Netlify**, or **GitHub Pages** (zero build step required).
