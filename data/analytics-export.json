@@ -1,0 +1,58 @@
+{
+  "property": "RelayFlow (GA4 + LinkedIn Ads + HubSpot Export)",
+  "currency": "USD",
+  "weekly_timeseries": [
+    {
+      "week": "2026-W47",
+      "sessions_total": 3420,
+      "sessions_organic": 1480,
+      "sessions_paid_search": 820,
+      "sessions_linkedin": 610,
+      "sessions_email": 310,
+      "sessions_direct": 200,
+      "leads": 112,
+      "ad_spend": 3840,
+      "email_open_rate": 38.4,
+      "email_click_rate": 5.1
+    },
+    {
+      "week": "2026-W48",
+      "sessions_total": 3790,
+      "sessions_organic": 1620,
+      "sessions_paid_search": 890,
+      "sessions_linkedin": 710,
+      "sessions_email": 350,
+      "sessions_direct": 220,
+      "leads": 131,
+      "ad_spend": 4120,
+      "email_open_rate": 40.2,
+      "email_click_rate": 5.6
+    },
+    {
+      "week": "2026-W49",
+      "sessions_total": 4150,
+      "sessions_organic": 1810,
+      "sessions_paid_search": 940,
+      "sessions_linkedin": 790,
+      "sessions_email": 380,
+      "sessions_direct": 230,
+      "leads": 152,
+      "ad_spend": 4300,
+      "email_open_rate": 41.8,
+      "email_click_rate": 6.2
+    },
+    {
+      "week": "2026-W50",
+      "sessions_total": 4680,
+      "sessions_organic": 2067,
+      "sessions_paid_search": 1020,
+      "sessions_linkedin": 910,
+      "sessions_email": 430,
+      "sessions_direct": 253,
+      "leads": 184,
+      "ad_spend": 4450,
+      "email_open_rate": 43.5,
+      "email_click_rate": 6.8
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marketing Analytics Dashboard | RelayFlow Portfolio</title>
+  <meta name="description" content="Interactive marketing analytics dashboard tracking GA4 traffic, channel attribution, conversion rate, CPL, and email engagement." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" defer></script>
+  <script src="assets/js/dashboard.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-badge" aria-hidden="true">R</span>
+        <span>RelayFlow</span>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="blog/b2b-saas-customer-onboarding-checklist.html">Blog</a></li>
+          <li><a href="dashboard.html" aria-current="page">Analytics Dashboard</a></li>
+          <li><a href="campaigns.html">Ad Campaigns</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <span class="eyebrow">GA4 + Ad Platform + Email Reporting</span>
+    <h1 style="margin-bottom:0.5rem;">Marketing Analytics Dashboard</h1>
+    <p class="lead">Powered by <code>data/analytics-export.json</code>—structured like a real GA4 &amp; ad platform export so you can swap in live data anytime.</p>
+
+    <!-- KPI Summary Row -->
+    <div class="metric-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-bottom:2rem;">
+      <div class="metric-box">
+        <strong id="kpiSessions">—</strong>
+        <span>Weekly Sessions</span>
+      </div>
+      <div class="metric-box">
+        <strong id="kpiCvr">—</strong>
+        <span>Trial Conversion Rate</span>
+      </div>
+      <div class="metric-box">
+        <strong id="kpiCpl">—</strong>
+        <span>Blended Cost Per Lead</span>
+      </div>
+      <div class="metric-box">
+        <strong id="kpiEmail">—</strong>
+        <span>Email Open / Click Rate</span>
+      </div>
+    </div>
+
+    <!-- Auto-Generated Weekly Summary -->
+    <section class="card" style="margin-bottom:2rem;" aria-labelledby="summary-heading">
+      <h2 id="summary-heading" style="margin-top:0;">Weekly Executive Summary (Auto-Generated)</h2>
+      <ul id="weeklyInsights" style="margin:0; padding-left:1.25rem; color:var(--muted); display:grid; gap:0.5rem;"></ul>
+    </section>
+
+    <!-- Charts Grid -->
+    <div class="grid-2">
+      <div class="card">
+        <h3>Traffic Over Time (WoW)</h3>
+        <canvas id="trafficChart" aria-label="Traffic over time chart"></canvas>
+      </div>
+      <div class="card">
+        <h3>Traffic by Channel (Latest Week)</h3>
+        <canvas id="channelChart" aria-label="Traffic by channel chart"></canvas>
+      </div>
+      <div class="card">
+        <h3>Conversion Rate &amp; Cost Per Lead</h3>
+        <canvas id="cplChart" aria-label="Conversion rate and cost per lead chart"></canvas>
+      </div>
+      <div class="card">
+        <h3>Email Open &amp; Click Rates</h3>
+        <canvas id="emailChart" aria-label="Email open and click rates chart"></canvas>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>RelayFlow</strong> — Marketing Analytics Portfolio</div>
+      <div class="footer-links">
+        <a href="index.html">Landing Page</a>
+        <a href="campaigns.html">Ad Campaigns</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
